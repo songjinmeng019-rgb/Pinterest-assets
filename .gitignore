@@ -1,0 +1,21 @@
+# Local-only (never push)
+batches/
+manifests/
+__pycache__/
+
+# Secrets and factory payloads
+*.pdf
+*.env
+.env*
+*.json
+*.log
+*.tmp
+
+# Raster leaks — public repo only ships JPG/MP4 under media/
+*.png
+
+# Allow GitHub Pages assets (JPG + MP4 only)
+!media/
+!media/**/
+!media/**/*.jpg
+!media/**/*.mp4
